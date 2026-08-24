@@ -136,7 +136,7 @@ A documentação permite visualizar e testar os endpoints diretamente pelo naveg
 ### 1. Clone o repositório
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/Paulo-prog1978/api-gestao-financeira.git
 ```
 
 > O endereço do repositório será atualizado após a publicação do projeto no GitHub.
